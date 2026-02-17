@@ -1,0 +1,8 @@
+
+{
+  "name": "Harini's Math Quest",
+  "description": "A personalized math game for Harini, created with love by Sivasudhan. Master tables, roots, and cubes across 100 challenging levels with real-time rough work support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
